@@ -18,7 +18,7 @@ const Projects = () => {
       ],
       technologies: ["MongoDB", "Express.js", "React.js", "Node.js", "Redis", "Razorpay", "JWT"],
       github: "https://github.com/Rahulsati22/cohort3.0/tree/main/Ecommerce-store",
-      live: "https://github.com/Rahulsati22/cohort3.0/tree/main/Ecommerce-store",
+      live: "https://sneakerzy-9.onrender.com/",
       image: "🛒",
       color: "from-blue-500 to-blue-600"
     },
